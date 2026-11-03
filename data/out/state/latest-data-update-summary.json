@@ -1,77 +1,77 @@
 {
-  "refreshed_at_unix": 1793133761,
-  "clone_run_at_unix": 1793133759,
-  "release_run_at_unix": 1793133761,
-  "obsidian_release_fetch_at_unix": 1793132570,
-  "latest_plugin_download_snapshot_date": "2026-10-26",
-  "latest_obsidian_release_date": "2026-10-22",
-  "latest_obsidian_version": "1.14.5",
+  "refreshed_at_unix": 1793700930,
+  "clone_run_at_unix": 1793700764,
+  "release_run_at_unix": 1793700805,
+  "obsidian_release_fetch_at_unix": 1793700930,
+  "latest_plugin_download_snapshot_date": "2026-11-02",
+  "latest_obsidian_release_date": "2026-11-02",
+  "latest_obsidian_version": "1.15.0",
   "plugins": {
-    "total": 10289,
-    "active": 9547,
-    "removed": 742,
-    "total_downloads": 170446424,
-    "version_snapshots": 122181
+    "total": 10625,
+    "active": 9861,
+    "removed": 764,
+    "total_downloads": 173318617,
+    "version_snapshots": 126670
   },
   "themes": {
-    "total": 1095,
-    "active": 943,
-    "removed": 152
+    "total": 1126,
+    "active": 972,
+    "removed": 154
   },
   "releases": {
-    "changelog_entries": 491,
-    "github_release_snapshots": 174,
-    "interpolated_release_snapshots": 174,
-    "asset_count": 991,
-    "download_snapshots": 57174
+    "changelog_entries": 493,
+    "github_release_snapshots": 175,
+    "interpolated_release_snapshots": 175,
+    "asset_count": 1000,
+    "download_snapshots": 58174
   },
   "clone": {
-    "tracked": 10349,
-    "ok": 9497,
-    "skipped": 795,
-    "failed": 18,
-    "success_rate": 0.9981082501313715,
+    "tracked": 10689,
+    "ok": 9823,
+    "skipped": 821,
+    "failed": 22,
+    "success_rate": 0.9977653631284916,
     "failed_plugins": [
-      "vocabweave",
-      "borderless-tab",
-      "cyberware",
-      "reading-tracker",
-      "yet-another-all-in-one"
+      "speech-to-text",
+      "yet-another-all-in-one",
+      "thinker",
+      "hide-tags",
+      "cyberware"
     ],
     "status_counts": [
       {
         "label": "ok",
-        "count": 9497,
-        "share": 0.9176732051405933
+        "count": 9823,
+        "share": 0.9189821311628777
       },
       {
         "label": "skipped_removed",
-        "count": 795,
-        "share": 0.0768190163300802
+        "count": 821,
+        "share": 0.0768079333894658
       },
       {
         "label": "version_history_missing",
-        "count": 39,
-        "share": 0.0037684800463812927
+        "count": 23,
+        "share": 0.0021517447843577508
       },
       {
         "label": "failed",
-        "count": 18,
-        "share": 0.001739298482945212
+        "count": 22,
+        "share": 0.002058190663298718
       }
     ]
   },
   "release_acquisition": {
-    "tracked": 10093,
-    "ok": 6735,
-    "retained_previous_main_js": 3260,
-    "no_release": 22,
+    "tracked": 10432,
+    "ok": 7125,
+    "retained_previous_main_js": 3221,
+    "no_release": 25,
     "no_main_js_asset": 2,
     "error_count": 25,
-    "main_js_coverage": 10005,
-    "main_js_coverage_rate": 0.9912810859011196,
-    "total_main_js_bytes": 6705819301,
-    "average_main_js_bytes": 670246,
+    "main_js_coverage": 10356,
+    "main_js_coverage_rate": 0.9927147239263804,
+    "total_main_js_bytes": 6956122118,
+    "average_main_js_bytes": 671699,
     "largest_main_js": {
       "repo": "salokingreen/NAI4Obsidian",
       "size_bytes": 127704263
@@ -79,79 +79,79 @@
     "status_counts": [
       {
         "label": "ok",
-        "count": 6735,
-        "share": 0.667294164272268
+        "count": 7125,
+        "share": 0.6829946319018405
       },
       {
         "label": "main_js_not_updated_since_success",
-        "count": 3260,
-        "share": 0.32299613593579707
+        "count": 3221,
+        "share": 0.3087615030674847
       },
       {
         "label": "version_history_missing",
-        "count": 49,
-        "share": 0.004854849895967502
+        "count": 34,
+        "share": 0.00325920245398773
       },
       {
         "label": "no_release_for_version",
-        "count": 21,
-        "share": 0.0020806499554146436
+        "count": 24,
+        "share": 0.0023006134969325155
       },
       {
         "label": "main_js_download_failed:request",
         "count": 10,
-        "share": 0.0009907856930545923
+        "share": 0.0009585889570552147
       },
       {
         "label": "helper_plugin_missing",
         "count": 9,
-        "share": 0.0008917071237491331
+        "share": 0.0008627300613496933
       },
       {
         "label": "release_for_manifest_version_missing",
         "count": 6,
-        "share": 0.0005944714158327553
+        "share": 0.0005751533742331289
       },
       {
         "label": "no_main_js_asset",
         "count": 2,
-        "share": 0.00019815713861091845
+        "share": 0.00019171779141104295
       },
       {
         "label": "no_release",
         "count": 1,
-        "share": 0.00009907856930545922
+        "share": 0.00009585889570552147
       }
     ]
   },
   "repo_analysis": {
-    "tracked": 10289,
-    "active_success": 9507,
-    "active_failures": 40,
-    "removed_skipped": 742,
-    "coverage_rate": 0.9958102021577458,
+    "tracked": 10625,
+    "active_success": 9835,
+    "active_failures": 26,
+    "removed_skipped": 764,
+    "coverage_rate": 0.9973633505729642,
     "failure_samples": [
-      "aktar",
-      "articledrop",
-      "blockquote-counter",
+      "ai-paste-cleaner",
       "borderless-tab",
-      "canvas-view-memory"
+      "clowder-atlas",
+      "cpr-character-sheet",
+      "doable"
     ],
     "error_counts": [
       {
         "label": "repository_missing",
-        "count": 40,
-        "share": 0.004189797842254111
+        "count": 26,
+        "share": 0.0026366494270357974
       },
       {
         "label": "manifest_read_error",
         "count": 6,
-        "share": 0.0006284696763381167
+        "share": 0.000608457560085184
       },
       {
         "label": "manifest_parse_error",
         "count": 2,
-        "share": 0.00020948989211270555
+        "share": 0.00020281918669506134
       }
     ]
   }
