@@ -6,6 +6,7 @@ import CapabilityDistributionChart from '../../components/svelte/charts/mainjs/C
 import MinificationScoreDistributionChart from '../../components/svelte/charts/misc/MinificationScoreDistributionChart.svelte';
 import ReleaseSizeDistributionChart from '../../components/svelte/charts/misc/ReleaseSizeDistributionChart.svelte';
 import { getPluginDataArray } from '../../utils/data';
+import { formatBytes } from '../../utils/chartFormats';
 
 const data = await getPluginDataArray();
 const view = data.view();
@@ -36,17 +37,6 @@ const mainJsMinificationScoreDistribution = Array.from(view.main_js_minification
 const avgReleaseSize = releaseSizeDistribution.length > 0 ? releaseSizeDistribution.reduce((acc, curr) => acc + curr, 0) / releaseSizeDistribution.length : 0;
 const medReleaseSize = releaseSizeDistribution.length > 0 ? releaseSizeDistribution[Math.floor(releaseSizeDistribution.length / 2)] : 0;
 
-function formatBytes(bytes: number): string {
-    if (bytes === 0) {
-        return '0 B';
-    }
-
-    const units = ['B', 'KB', 'MB', 'GB'];
-    const exponent = Math.min(Math.floor(Math.log(bytes) / Math.log(1024)), units.length - 1);
-    const value = bytes / 1024 ** exponent;
-
-    return value.toFixed(value >= 100 ? 0 : value >= 10 ? 1 : 2) + ' ' + units[exponent];
-}
 ---
 
 <StarlightPage
@@ -119,7 +109,8 @@ function formatBytes(bytes: number): string {
     <p>
         The following chart shows the distribution of latest release <code>main.js</code> sizes per plugin. The average scanned release has a size of {
             formatBytes(avgReleaseSize)
-        }, while the median is {formatBytes(medReleaseSize)}.
+        }, while the median is {formatBytes(medReleaseSize)}. The histogram groups sizes into logarithmic byte ranges, with bar heights showing plugin counts.
+        Hover a bar to see its range, count, and percentage of plugins.
     </p>
 
     <ReleaseSizeDistributionChart dataPoints={releaseSizeDistribution} client:idle />

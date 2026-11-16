@@ -22,7 +22,6 @@ const downloadNameDataPoints = individualDownloadDataPoints
 
 const downloadDistributionDataPoints = individualDownloadDataPoints
 	.filter(x => x.downloads > 0 && x.version_count > 0)
-	.sort((a, b) => b.downloads - a.downloads)
 	.map(point => {
 		return point.downloads;
 	});
@@ -42,13 +41,17 @@ const downloadDistributionDataPoints = individualDownloadDataPoints
 	<h2 id="plugin-downloads-correlations">Plugin Downloads Correlations</h2>
 
 	<p>
-		The first figure shows the correlation between the number of downloads and the number of releases. This shows that plugins with more downloads tend to have
-		more releases. The second figure depicts the correlation between downloads and total line of code. The third figure shows the correlation between the number
-		of downloads and the initial release time.
+		The following heatmaps show how plugin downloads relate to releases, lines of code, and initial release date. Each cell counts the number of plugins the
+		cells range. Brighter colors equate to more plugins, while empty cells contain none. You can hover over a cell to see its values.
 	</p>
 
+	<p>This heatmap shows the relationship between plugin downloads and the number of releases.</p>
 	<DownloadRelationVersionCountChart client:idle />
+
+	<p>This heatmap shows the relationship between plugin downloads and total lines of code.</p>
 	<DownloadRelationLocChart client:idle />
+
+	<p>This heatmap shows the relationship between plugin downloads and the initial release date.</p>
 	<DownloadRelationReleaseDateChart client:idle />
 
 	<!-- <p>
@@ -59,8 +62,8 @@ const downloadDistributionDataPoints = individualDownloadDataPoints
 	<DownloadNameChart dataPoints={downloadNameDataPoints} client:idle /> -->
 
 	<p>
-		This chart shows the overall distribution of downloads, it is clear that the majority of plugins have a low number of downloads, with a few plugins having a
-		very high number of downloads.
+		This histogram shows how many plugins fall into each download range. Download ranges use a logarithmic scale so you can compare small and large totals. Bar
+		heights show the number of plugins on a linear scale. Hover a bar to see its range, count, and percentage of plugins.
 	</p>
 
 	<DownloadDistributionChart dataPoints={downloadDistributionDataPoints} client:idle />

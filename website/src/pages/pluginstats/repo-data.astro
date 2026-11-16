@@ -110,7 +110,8 @@ const medFileCount = fileCountDistribution.length > 0 ? fileCountDistribution[Ma
 
 	<p>
 		The next chart shows the distribution of the total lines of code per plugin. The average plugin has {toCompactString(avgLoc)} lines of code while the median plugin
-		has only {toCompactString(medLoc)} lines of code.
+		has only {toCompactString(medLoc)} lines of code. The histogram groups plugins into logarithmic ranges of lines of code, with bar heights showing plugin counts.
+		Hover a bar to see its range, count, and percentage of plugins.
 	</p>
 
 	<LocDistributionChart dataPoints={locDistribution} client:idle />
@@ -126,7 +127,8 @@ const medFileCount = fileCountDistribution.length > 0 ? fileCountDistribution[Ma
 
 	<p>
 		The next chart shows the distribution of the number of code files per plugin. The average plugin has {toCompactString(avgFileCount)} code files while the median
-		plugin has only {toCompactString(medFileCount)} code files.
+		plugin has only {toCompactString(medFileCount)} code files. The histogram groups plugins into logarithmic file-count ranges, with bar heights showing plugin counts.
+		Hover a bar to see its range, count, and percentage of plugins.
 	</p>
 
 	<FileDistributionChart dataPoints={fileCountDistribution} client:idle />

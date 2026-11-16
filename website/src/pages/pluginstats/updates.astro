@@ -32,7 +32,10 @@ const updatesWeeklyDataPoints = view.updates_weekly(data);
 
 	<UpdatesWeeklyChart dataPoints={updatesWeeklyDataPoints} client:idle />
 
-	<p>The following chart shows the overall distribution of plugin inactivity.</p>
+	<p>
+		This histogram groups plugins by days since their last update, in 90-day ranges. Bar heights show the number of plugins in each range. Hover a bar to see
+		its range, count, and percentage of plugins.
+	</p>
 
 	<InactivityDistributionChart dataPoints={inactivityDistributionDataPoints} client:idle />
 
