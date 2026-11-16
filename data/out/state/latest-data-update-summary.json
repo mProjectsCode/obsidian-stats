@@ -1,77 +1,77 @@
 {
-  "refreshed_at_unix": 1793700930,
-  "clone_run_at_unix": 1793700764,
-  "release_run_at_unix": 1793700805,
-  "obsidian_release_fetch_at_unix": 1793700930,
-  "latest_plugin_download_snapshot_date": "2026-11-02",
-  "latest_obsidian_release_date": "2026-11-02",
-  "latest_obsidian_version": "1.15.0",
+  "refreshed_at_unix": 1794833384,
+  "clone_run_at_unix": 1794833250,
+  "release_run_at_unix": 1794833251,
+  "obsidian_release_fetch_at_unix": 1794833384,
+  "latest_plugin_download_snapshot_date": "2026-11-16",
+  "latest_obsidian_release_date": "2026-11-12",
+  "latest_obsidian_version": "1.15.1",
   "plugins": {
-    "total": 10625,
-    "active": 9861,
-    "removed": 764,
-    "total_downloads": 173318617,
-    "version_snapshots": 126670
+    "total": 11261,
+    "active": 10468,
+    "removed": 793,
+    "total_downloads": 177707078,
+    "version_snapshots": 134281
   },
   "themes": {
-    "total": 1126,
-    "active": 972,
-    "removed": 154
+    "total": 1195,
+    "active": 1037,
+    "removed": 158
   },
   "releases": {
-    "changelog_entries": 493,
-    "github_release_snapshots": 175,
-    "interpolated_release_snapshots": 175,
-    "asset_count": 1000,
-    "download_snapshots": 58174
+    "changelog_entries": 497,
+    "github_release_snapshots": 176,
+    "interpolated_release_snapshots": 176,
+    "asset_count": 1009,
+    "download_snapshots": 59183
   },
   "clone": {
-    "tracked": 10689,
-    "ok": 9823,
-    "skipped": 821,
-    "failed": 22,
-    "success_rate": 0.9977653631284916,
+    "tracked": 11327,
+    "ok": 10419,
+    "skipped": 852,
+    "failed": 20,
+    "success_rate": 0.9980841076731488,
     "failed_plugins": [
-      "speech-to-text",
-      "yet-another-all-in-one",
-      "thinker",
       "hide-tags",
-      "cyberware"
+      "cyberware",
+      "weixin-sync",
+      "skill-switchboard",
+      "xmind-open"
     ],
     "status_counts": [
       {
         "label": "ok",
-        "count": 9823,
-        "share": 0.9189821311628777
+        "count": 10419,
+        "share": 0.9198375562814514
       },
       {
         "label": "skipped_removed",
-        "count": 821,
-        "share": 0.0768079333894658
+        "count": 852,
+        "share": 0.0752185044583738
       },
       {
         "label": "version_history_missing",
-        "count": 23,
-        "share": 0.0021517447843577508
+        "count": 36,
+        "share": 0.0031782466672552307
       },
       {
         "label": "failed",
-        "count": 22,
-        "share": 0.002058190663298718
+        "count": 20,
+        "share": 0.0017656925929195727
       }
     ]
   },
   "release_acquisition": {
-    "tracked": 10432,
-    "ok": 7125,
-    "retained_previous_main_js": 3221,
-    "no_release": 25,
+    "tracked": 11062,
+    "ok": 7802,
+    "retained_previous_main_js": 3162,
+    "no_release": 26,
     "no_main_js_asset": 2,
-    "error_count": 25,
-    "main_js_coverage": 10356,
-    "main_js_coverage_rate": 0.9927147239263804,
-    "total_main_js_bytes": 6956122118,
-    "average_main_js_bytes": 671699,
+    "error_count": 24,
+    "main_js_coverage": 10973,
+    "main_js_coverage_rate": 0.9919544386186946,
+    "total_main_js_bytes": 7553376304,
+    "average_main_js_bytes": 688360,
     "largest_main_js": {
       "repo": "salokingreen/NAI4Obsidian",
       "size_bytes": 127704263
@@ -79,79 +79,79 @@
     "status_counts": [
       {
         "label": "ok",
-        "count": 7125,
-        "share": 0.6829946319018405
+        "count": 7802,
+        "share": 0.70529741457241
       },
       {
         "label": "main_js_not_updated_since_success",
-        "count": 3221,
-        "share": 0.3087615030674847
+        "count": 3162,
+        "share": 0.2858434279515458
       },
       {
         "label": "version_history_missing",
-        "count": 34,
-        "share": 0.00325920245398773
+        "count": 46,
+        "share": 0.004158380039775809
       },
       {
         "label": "no_release_for_version",
-        "count": 24,
-        "share": 0.0023006134969325155
-      },
-      {
-        "label": "main_js_download_failed:request",
-        "count": 10,
-        "share": 0.0009585889570552147
+        "count": 25,
+        "share": 0.00225998915205207
       },
       {
         "label": "helper_plugin_missing",
         "count": 9,
-        "share": 0.0008627300613496933
+        "share": 0.0008135960947387453
+      },
+      {
+        "label": "main_js_download_failed:request",
+        "count": 9,
+        "share": 0.0008135960947387453
       },
       {
         "label": "release_for_manifest_version_missing",
         "count": 6,
-        "share": 0.0005751533742331289
+        "share": 0.0005423973964924968
       },
       {
         "label": "no_main_js_asset",
         "count": 2,
-        "share": 0.00019171779141104295
+        "share": 0.0001807991321641656
       },
       {
         "label": "no_release",
         "count": 1,
-        "share": 0.00009585889570552147
+        "share": 0.0000903995660820828
       }
     ]
   },
   "repo_analysis": {
-    "tracked": 10625,
-    "active_success": 9835,
-    "active_failures": 26,
-    "removed_skipped": 764,
-    "coverage_rate": 0.9973633505729642,
+    "tracked": 11261,
+    "active_success": 10429,
+    "active_failures": 39,
+    "removed_skipped": 793,
+    "coverage_rate": 0.9962743599541459,
     "failure_samples": [
-      "ai-paste-cleaner",
-      "borderless-tab",
-      "clowder-atlas",
-      "cpr-character-sheet",
-      "doable"
+      "accretion-disk",
+      "advanced-web-link-features",
+      "autocomplete",
+      "book-desk",
+      "borderless-tab"
     ],
     "error_counts": [
       {
         "label": "repository_missing",
-        "count": 26,
-        "share": 0.0026366494270357974
+        "count": 39,
+        "share": 0.003725640045854031
       },
       {
         "label": "manifest_read_error",
         "count": 6,
-        "share": 0.000608457560085184
+        "share": 0.0005731753916698509
       },
       {
         "label": "manifest_parse_error",
         "count": 2,
-        "share": 0.00020281918669506134
+        "share": 0.00019105846388995032
       }
     ]
   }

@@ -992,20 +992,20 @@
     "modifications"
   ],
   "conditions": [
-    "include-copyright",
-    "disclose-source",
-    "network-use-disclose",
     "document-changes",
     "include-copyright--source",
+    "same-license",
+    "network-use-disclose",
+    "disclose-source",
     "same-license--library",
-    "same-license--file",
-    "same-license"
+    "include-copyright",
+    "same-license--file"
   ],
   "limitations": [
-    "trademark-use",
-    "warranty",
     "liability",
-    "patent-use"
+    "patent-use",
+    "warranty",
+    "trademark-use"
   ],
   "descriptions": {
     "permissions": [
