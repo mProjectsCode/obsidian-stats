@@ -985,27 +985,27 @@
     }
   ],
   "permissions": [
+    "commercial-use",
     "private-use",
-    "patent-use",
     "modifications",
     "distribution",
-    "commercial-use"
+    "patent-use"
   ],
   "conditions": [
-    "include-copyright--source",
-    "same-license--library",
-    "same-license",
-    "network-use-disclose",
-    "include-copyright",
-    "document-changes",
     "disclose-source",
-    "same-license--file"
+    "same-license",
+    "include-copyright--source",
+    "include-copyright",
+    "same-license--library",
+    "same-license--file",
+    "network-use-disclose",
+    "document-changes"
   ],
   "limitations": [
-    "patent-use",
     "warranty",
-    "liability",
-    "trademark-use"
+    "patent-use",
+    "trademark-use",
+    "liability"
   ],
   "descriptions": {
     "permissions": [
